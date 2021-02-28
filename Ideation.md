@@ -1,7 +1,7 @@
 **Story arc:**
 The story will start by a general overview and display of all of the athlete protests across different sports, basketball, football, soccer, tennis, and more. It will include the disapproval from fans and the negativity surrounding their peaceful acts of justice.
 
-(https://twitter.com/i/status/1304220680796463104) 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6Fiy8IJM9rQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
 
