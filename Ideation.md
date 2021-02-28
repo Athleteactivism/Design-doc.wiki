@@ -1,6 +1,9 @@
-What will the story arc be?
+**Story arc:**
+The story will start by a general overview and display of all of the athlete protests across different sports, basketball, football, soccer, tennis, and more. It will include the disapproval from fans and the negativity surrounding their peaceful acts of justice.
 
-The experience will follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
+(https://twitter.com/i/status/1304220680796463104) 
+
+The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
 
 Lebron: growing up, experienced racism as a young black man in America, pressure as a 16-year-old, needing to be perfect, no matter how successful you are, there are still people against him, leading the NBA in the bubble
 
