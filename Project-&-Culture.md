@@ -2,3 +2,5 @@ What is the sport controversy that your project is focusing upon?
 What role does culture have in the controversy? 
 What does the controversy reveal about the social-political culture? 
 What are the major viewpoints of stakeholders in the controversy that could be the focus of the ultimate VR experience?
+Colin Kaepernick knee incident essentially started a worldwide movement. August 26,2016 during a preseason game against the Green Bay Packers, Mr.Kaepernick decided to take knee during the national anthem. When asked about the event in a later interview, he reveals that he kneeled because he thinks our country (USA) "oppresses black people and people of color". After the San Francisco 49ers made it clear that they would be cutting hm, he opted out of his contract and became jobless. This gained heavy media attention because there were many repots of Colin Kaepernick being blackballed by the GMs.
+![](https://www.gannett-cdn.com/presto/2020/08/26/USAT/552f90f2-e7b1-42ca-8398-739c78574a0f-USATSI_9591729.jpg?crop=3803,2431,x416,y368&width=660&height=422&format=pjpg&auto=webp)
