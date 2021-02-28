@@ -1,5 +1,5 @@
 ### Elevator Pitch 
-* The cultural movement, Black Lives Matter, forced organizations and teams to finally give their players power to use their platforms for rapid change this summer. This project is meant for anyone who loves sports, regardless of their stance on politics or controversial topics like racism. We designed an experience that will help you better understand the lives of high-profile athletes you love to cheer for and against by putting you in their shoes virtually.
+* The Generation movement, Black Lives Matter, forced organizations and teams to finally give their players power to use their platforms to promote change this summer. This project is meant for anyone who loves sports, regardless of their stance on politics or controversial topics like racism. We designed an experience that will help you better understand the lives of high-profile athletes you love to cheer for and against by putting you in their shoes virtually.
 
 What is your story about?
 Who is the story for? 
