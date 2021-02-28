@@ -8,7 +8,7 @@ Shown below is a video of KC Chiefs Fans BOOING Players As They Link Hands In A 
 
 The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
 
-![alt-text-1](https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2013%2F1011%2Fmag_lebron%2Dtrilogy01jr_576.jpg&w=1140&cquality=40&format=jpg "title-1") ![alt-text-2](https://img2.thelist.com/img/gallery/the-untold-truth-of-megan-rapinoe/megan-rapinoe-grew-up-in-a-conservative-area-1562608283.jpg "title-2")
+!img width="460" height="300" scr=(https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2013%2F1011%2Fmag_lebron%2Dtrilogy01jr_576.jpg&w=1140&cquality=40&format=jpg "title-1") !img width="460" height="300"scr=(https://img2.thelist.com/img/gallery/the-untold-truth-of-megan-rapinoe/megan-rapinoe-grew-up-in-a-conservative-area-1562608283.jpg "title-2")
 
 
 Lebron James: Lebron James is one of the most recognized and richest athletes in the world. However, even the biggest stars are still human beings — Lebron is living proof of that reality. Lebron's childhood was incredibly challenging, one characterized by the difficulties being raised by only his mother and the racism as a young black man in America. As a rising star in his teens, there was immense pressure on the 16-year-old to be perfect and to achieve his goal to reach the NBA. Yet even after he grew into an accomplished athlete, no matter how successful he was, there are still countless people hating against him and criticizing him. 
