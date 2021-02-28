@@ -19,5 +19,5 @@ Many athletes argue that issues of racial equality can not be ignored any longer
 </p>
 <p align="center"> https://media1.s-nbcnews.com/i/newscms/2020_31/3401236/200731-blm-nba-pelicans-jazz-kneel-se-1020a_f6eefa0840f6f4cd0c584bf804099d02.jpg</p>
 
-The opposition believes that players do not have this right. They argue that athletes have a job and that job does not involve discussing politics. Not o
+The opposition believes that players do not have a right to use sports as a way of talking about politics. Traditionally athletes were looked down upon for talking about sports. Many fans still hold this sentiment and athletes are still looked down upon for speaking up. American fan culture uses sports as an escape from the problems they face in real life but for the first time, these problems were blasted in full force by the organizations who had previously never allowed players and coaches to speak out in the manner in which they did. 
 
