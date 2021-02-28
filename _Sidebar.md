@@ -1,7 +1,8 @@
 #### [Introduction](https://github.com/Athleteactivism/Design-doc/wiki/Introduction)
 ____________________
+
 ### Sport and Culture
-#### [Project Examples —] (https://github.com/Athleteactivism/Design-doc/wiki/Project-Examples)
+#### [Project Examples —](https://github.com/Athleteactivism/Design-doc/wiki/Project-Examples)
 
 
 ***
