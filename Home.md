@@ -1,4 +1,5 @@
-Welcome to the Design-doc wiki!
+Welcome to the Athlete Activism wiki!
+
 #### [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ____________________
 
