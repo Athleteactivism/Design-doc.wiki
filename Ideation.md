@@ -1,7 +1,11 @@
 **Story arc:**
 The story will start by a general overview and display of all of the athlete protests across different sports, basketball, football, soccer, tennis, and more. It will include the disapproval from fans and the negativity surrounding their peaceful acts of justice.
 
+Shown below is a video of KC Chiefs Fans BOOING Players As They Link Hands In A Moment Of Unity (https://youtu.be/6Fiy8IJM9rQ):
+
 [![KC Chiefs Fans BOOING Players As They Link Hands In A Moment Of Unity](https://i.ytimg.com/vi/6Fiy8IJM9rQ/hqdefault.jpg)](https://youtu.be/6Fiy8IJM9rQ)
+
+
 
 
 The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
