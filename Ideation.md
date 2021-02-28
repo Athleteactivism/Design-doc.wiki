@@ -35,7 +35,7 @@ Megan Rapinoe kneels during the playing of the national anthem:
 <p align="center">
 (Photograph: Kyle Robertson/AP)
 
-**The two athletes shown above are only 2 of many and do not encompass the stories of all athletes. However, highlighting their perspectives might help people understand why they chose to use their platforms to protest. Yes, they are athletes, but they are also human too. **
+The two athletes shown above are only 2 of many and do not encompass the stories of all athletes. However, highlighting their perspectives might help people understand why they chose to use their platforms to protest. Yes, they are athletes, but they are also human too. 
 
 ## **Purpose of the VR experience:** 
 
