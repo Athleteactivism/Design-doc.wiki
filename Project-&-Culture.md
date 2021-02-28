@@ -7,3 +7,5 @@ Gaining support from celebrities and athletes around the world, it was no doubt 
 ![](https://akm-img-a-in.tosshub.com/indiatoday/images/story/202102/lebronzlatan_1200x768.jpeg?XiKO4XGl31.Zd9DuKHKCIjcI6qmt5.1j&size=770:433)
 
 The ultimate VR experience should entail the point of view an athlete, what they do on a day to day basis, and what is was like during their childhood. As a fan, it is easy to judge them because we see their lives as luxurious but through this VR experience, we will be able to experience what they experience, the bad and the good. This will give both sides an understanding of each other and hopefully bring resolution to the conflict.
+
+(https://apnews.com/article/nba-serie-a-los-angeles-lakers-lebron-james-political-activism-96812a1e4447852e48e0c61bd4ec3ab5)
