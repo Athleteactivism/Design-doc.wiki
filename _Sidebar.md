@@ -20,7 +20,7 @@ ____________________
 ***
 
 ### Collaboration
-#### Project Diary
+#### [Project Diary](https://github.com/Athleteactivism/Design-doc/wiki/Project-Diary)
 #### Meeting Notes
 #### Group Charter
 
