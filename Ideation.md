@@ -1,5 +1,5 @@
 What will the story arc be?
-
+The experience
 
 What is the purpose of the VR experience? 
 
@@ -16,6 +16,9 @@ The story is going to be based on the perspective of many athletes' childhoods a
 
 Why are you telling this story and not another one based on the various options?
 
+Time and time again, people with little to no experience or knowledge of a sports are compelled to advise athletes on what they should do and judge their decisions. Because of the public pressure, many athletes are forced to silence their opinions and perspectives. As a group, we believe that the stories of these athletes need to be spotlighted, to prevent any misunderstanding or misconceptions. 
 
 Is the story you are telling a dominant narrative in the culture or a counter-narrative? 
-This section may include a variety of options to express your initial story -- from photos, video clips, drawing, storyboard, and the list goes on. You want to make sure that we can follow what the bones of the story will be and why you’ve decided to tell this story over others.
+
+The story is a counter-narrative because it goes against the idea that athletes should focus on playing their sports. 
+
