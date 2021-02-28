@@ -11,7 +11,7 @@ ____________________
 
 ***
 ### Storytelling
-#### [Ideation](
+#### [Ideation](https://github.com/Athleteactivism/Design-doc/wiki/Ideation)
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
