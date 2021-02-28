@@ -1,5 +1,10 @@
 What will the story arc be?
-The experience
+
+The experience will follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
+
+Lebron: growing up, experienced racism as a young black man in America, pressure as a 16-year-old, needing to be perfect, no matter how successful you are, there are still people against him, leading the NBA in the bubble
+
+Megan Rapinoe:
 
 What is the purpose of the VR experience? 
 
