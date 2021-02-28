@@ -1,5 +1,10 @@
 What will the story arc be?
+
+
 What is the purpose of the VR experience? 
+The purpose of the VR experience is to allow people to understand the perspective and reasoning behind the activist athletes. Whether they are sport fans or not, it is crucial for this experience to create a space for conservation, and more importantly, allow people listen and understand athletes' choices before criticizing them. I hope that this project can foster empathy and a conversational space where people can bring their cultures and create more compassion, not conflict.
+ 
+
 What do you want the audience to take away from it? 
 What makes the story interesting?
 Why are you telling this story and not another one based on the various options?
