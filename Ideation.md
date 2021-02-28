@@ -6,11 +6,17 @@ Shown below is a video of KC Chiefs Fans BOOING Players As They Link Hands In A 
 [![KC Chiefs Fans BOOING Players As They Link Hands In A Moment Of Unity](https://i.ytimg.com/vi/6Fiy8IJM9rQ/hqdefault.jpg)](https://youtu.be/6Fiy8IJM9rQ)
 
 
-
-
 The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
 
-Lebron: growing up, experienced racism as a young black man in America, pressure as a 16-year-old, needing to be perfect, no matter how successful you are, there are still people against him, leading the NBA in the bubble
+Lebron James: Lebron James is one of the most recognized and richest athletes in the world. However, even the biggest stars are still human beings — Lebron is living proof of that reality. Lebron's childhood was incredibly challenging, one characterized by the difficulties being raised by only his mother and the racism as a young black man in America. As a rising star in his teens, there was immense pressure on the 16-year-old to be perfect and to achieve his goal to reach the NBA. Yet even after he grew into an accomplished athlete, no matter how successful he was, there are still countless people hating against him and criticizing him. 
+
+[![Lebron James childhood story](https://i.ytimg.com/vi/ScrANI0SvTI/hqdefault.jpg)](https://youtu.be/ScrANI0SvTI)
+
+[![Lebron James More than an Athelte](https://i.ytimg.com/vi/8IbUfAfDq4s/hqdefault.jpg)](https://youtu.be/8IbUfAfDq4s)
+
+
+
+(https://www.espn.com/nba/story/_/id/9825052/how-lebron-james-life-changed-fourth-grade-espn-magazine)
 
 Megan Rapinoe:
 
