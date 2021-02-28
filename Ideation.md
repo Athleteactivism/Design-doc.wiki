@@ -8,10 +8,12 @@ Shown below is a video of KC Chiefs Fans BOOING Players As They Link Hands In A 
 
 The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
 
-!img width="460" height="300" scr=(https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2013%2F1011%2Fmag_lebron%2Dtrilogy01jr_576.jpg&w=1140&cquality=40&format=jpg "title-1") !img width="460" height="300"scr=(https://img2.thelist.com/img/gallery/the-untold-truth-of-megan-rapinoe/megan-rapinoe-grew-up-in-a-conservative-area-1562608283.jpg "title-2")
+ <img width="460" height="300" src="https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2013%2F1011%2Fmag_lebron%2Dtrilogy01jr_576.jpg&w=1140&cquality=40&format=jpg"> <img width="460" height="300" src="https://img2.thelist.com/img/gallery/the-untold-truth-of-megan-rapinoe/megan-rapinoe-grew-up-in-a-conservative-area-1562608283.jpg "> 
+
+(Left: https://www.espn.com/nba/story/_/id/9825052/how-lebron-james-life-changed-fourth-grade-espn-magazine; Right: https://www.thelist.com/157733/the-untold-truth-of-megan-rapinoe/)
 
 
-Lebron James: Lebron James is one of the most recognized and richest athletes in the world. However, even the biggest stars are still human beings — Lebron is living proof of that reality. Lebron's childhood was incredibly challenging, one characterized by the difficulties being raised by only his mother and the racism as a young black man in America. As a rising star in his teens, there was immense pressure on the 16-year-old to be perfect and to achieve his goal to reach the NBA. Yet even after he grew into an accomplished athlete, no matter how successful he was, there are still countless people hating against him and criticizing him. 
+Lebron James: Lebron James is one of the most recognized and richest athletes in the world. However, even the biggest stars are still human beings — Lebron is living proof of that reality. Lebron's childhood was incredibly challenging, one characterized by the difficulties being raised by only his mother and the racism as a young black man in America. As a rising star in his teens, there was immense pressure on the 16-year-old to be perfect and to achieve his goal to reach the NBA. Yet even after he grew into an accomplished athlete, no matter how successful he is, there are still countless people hating against him and criticizing him. 
 
 [![Lebron James childhood story](https://i.ytimg.com/vi/ScrANI0SvTI/hqdefault.jpg)](https://youtu.be/ScrANI0SvTI)
 
@@ -19,7 +21,6 @@ Lebron James: Lebron James is one of the most recognized and richest athletes in
 
 
 
-(https://www.espn.com/nba/story/_/id/9825052/how-lebron-james-life-changed-fourth-grade-espn-magazine)
 
 Megan Rapinoe:
 
