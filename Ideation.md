@@ -20,5 +20,5 @@ Time and time again, people with little to no experience or knowledge of a sport
 
 Is the story you are telling a dominant narrative in the culture or a counter-narrative? 
 
-The story is a counter-narrative because it goes against the idea that athletes should focus on playing their sports. 
+The story is a counter-narrative because it goes against the argument that athletes should focus on playing their sports. 
 
