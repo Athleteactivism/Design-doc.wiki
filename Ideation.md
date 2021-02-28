@@ -28,14 +28,14 @@ Lebron James speaks on how he's more than an athlete: (https://youtu.be/8IbUfAfD
 
 (https://www.thelist.com/157733/the-untold-truth-of-megan-rapinoe/?utm_campaign=clip)
 
-
+<p align="center">
 Megan Rapinoe kneels during the playing of the national anthem: 
-
+<p align="center">
 <img width="400" height="300" src="https://i.guim.co.uk/img/media/834d12d3871fec1505231f60179a2e38c8942f7a/0_0_5184_3456/master/5184.jpg?width=620&quality=45&auto=format&fit=max&dpr=2&s=0cb1641e5a6d2a1f2d0607e17a580770">
-
+<p align="center">
 (Photograph: Kyle Robertson/AP)
 
-
+**The two athletes shown above are only 2 of many and do not encompass the stories of all athletes. However, highlighting their perspectives might help people understand why they chose to use their platforms to protest. Yes, they are athletes, but they are also human too. **
 
 ## **Purpose of the VR experience:** 
 
