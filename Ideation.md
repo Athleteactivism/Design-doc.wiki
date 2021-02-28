@@ -13,7 +13,7 @@ The experience will then follow the lives and experiences of two prominent sport
 (Left: https://www.espn.com/nba/story/_/id/9825052/how-lebron-james-life-changed-fourth-grade-espn-magazine; Right: https://www.thelist.com/157733/the-untold-truth-of-megan-rapinoe/)
 
 
-Lebron James: Lebron James is one of the most recognized and richest athletes in the world. However, even the biggest stars are still human beings — Lebron is living proof of that reality. Lebron's childhood was incredibly challenging, one characterized by the difficulties being raised by only his mother and the racism as a young black man in America. As a rising star in his teens, there was immense pressure on the 16-year-old to be perfect and to achieve his goal to reach the NBA. Yet even after he grew into an accomplished athlete, no matter how successful he is, there are still countless people hating against him and criticizing him. 
+**Lebron James:** Lebron James is one of the most recognized and richest athletes in the world. However, even the biggest stars are still human beings — Lebron is living proof of that reality. Lebron's childhood was incredibly challenging, one characterized by the difficulties being raised by only his mother and the racism as a young black man in America. As a rising star in his teens, there was immense pressure on the 16-year-old to be perfect and to achieve his goal to reach the NBA. Yet even after he grew into an accomplished athlete, no matter how successful he is, there are still countless people hating against him and criticizing him. 
 
 [![Lebron James childhood story](https://i.ytimg.com/vi/ScrANI0SvTI/hqdefault.jpg)](https://youtu.be/ScrANI0SvTI)
 
@@ -22,14 +22,14 @@ Lebron James: Lebron James is one of the most recognized and richest athletes in
 
 
 
-Megan Rapinoe:
+**Megan Rapinoe:**
 
 ## **Purpose of the VR experience:** 
 
 The purpose of the VR experience is to allow people to understand the perspective and reasoning behind the activist athletes. Whether they are sport fans or not, it is crucial for this experience to create a space for conservation, and more importantly, allow people to listen and to understand athletes' choices before criticizing them. I hope that this project can foster empathy and a conversational space where people can bring their respective cultures and create more compassion, not conflict.
  
 
-**## Audience takeaway:**
+## **Audience takeaway:**
 
 While athletes often get idealized and labeled as having the perfect life and occupation, they are human too. Because their name carries fame and honor, athletes feel so much pressure to play the part of the "unbreakable and ever-confident superhuman" — to be the perfect role model for all of their fans. Because of their circumstances and job as an entertainer, athletes' stories and their struggles are often neglected. Our project seeks to bring to light the stories of athletes themselves, that their experiences is what makes them who they are. Therefore, these activist athletes are simply reflecting on their own life and using their platform to fight for a better tomorrow for the generations that come after them. 
 
