@@ -15,14 +15,23 @@ The experience will then follow the lives and experiences of two prominent sport
 
 **Lebron James:** Lebron James is one of the most recognized and richest athletes in the world. However, even the biggest stars are still human beings — Lebron is living proof of that reality. Lebron's childhood was incredibly challenging, one characterized by the difficulties being raised by only his mother and the racism as a young black man in America. As a rising star in his teens, there was immense pressure on the 16-year-old to be perfect and to achieve his goal to reach the NBA. Yet even after he grew into an accomplished athlete, no matter how successful he is, there are still countless people hating against him and criticizing him. 
 
+Lebron James' childhood story: (https://youtu.be/ScrANI0SvTI)
+
 [![Lebron James childhood story](https://i.ytimg.com/vi/ScrANI0SvTI/hqdefault.jpg)](https://youtu.be/ScrANI0SvTI)
+
+Lebron James speaks on how he's more than an athlete: (https://youtu.be/8IbUfAfDq4s)
 
 [![Lebron James More than an Athelte](https://i.ytimg.com/vi/8IbUfAfDq4s/hqdefault.jpg)](https://youtu.be/8IbUfAfDq4s)
 
 
+**Megan Rapinoe:** Megan Rapinoe 
+
+Megan Rapinoe kneels during the playing of the national anthem: 
+
+<img width="400" height="300" src="https://i.guim.co.uk/img/media/834d12d3871fec1505231f60179a2e38c8942f7a/0_0_5184_3456/master/5184.jpg?width=620&quality=45&auto=format&fit=max&dpr=2&s=0cb1641e5a6d2a1f2d0607e17a580770">
+(Photograph: Kyle Robertson/AP)
 
 
-**Megan Rapinoe:**
 
 ## **Purpose of the VR experience:** 
 
