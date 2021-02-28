@@ -2,7 +2,7 @@
 ____________________
 
 ### Sport and Culture
-#### [Project Examples —](https://github.com/Athleteactivism/Design-doc/wiki/Project-Examples)
+#### [Project & Culture](https://github.com/Athleteactivism/Design-doc/wiki/Project-Examples)
 
 
 ***
