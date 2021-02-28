@@ -48,7 +48,7 @@ While athletes often get idealized and labeled as having the perfect life and oc
 
 ## **What makes the story interesting?**
 
-The story is going to be based on the perspective of many athletes' childhoods and their first-person point of view. It is going to be focused on their feelings and experiences as they combat negativity and criticism as they fight for equality.
+The story is going to be based on the perspective of athletes' childhoods and life experiences from their point of view. It is going to be focused on their feelings and experiences as they combat negativity and criticism when fighting for equality.
 
 ## **Why this story:**
 
