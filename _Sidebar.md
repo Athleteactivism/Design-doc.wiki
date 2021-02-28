@@ -1,7 +1,7 @@
 #### [Introduction](https://github.com/Athleteactivism/Design-doc/wiki/Introduction)
 ____________________
 ### Sport and Culture
-#### [Project Example - Taking a knee]
+#### Project Examples — (https://github.com/Athleteactivism/Design-doc/wiki/Project-Examples)
 
 
 ***
@@ -9,7 +9,7 @@ ____________________
 
 ***
 ### Storytelling
-#### [Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+#### [Ideation]
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
