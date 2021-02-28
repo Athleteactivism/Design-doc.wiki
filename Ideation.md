@@ -6,6 +6,7 @@ The purpose of the VR experience is to allow people to understand the perspectiv
  
 
 What do you want the audience to take away from it? 
+fight for a better tomorrow for the generations that come after them. 
 What makes the story interesting?
 Why are you telling this story and not another one based on the various options?
 Is the story you are telling a dominant narrative in the culture or a counter-narrative? 
