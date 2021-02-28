@@ -21,7 +21,7 @@ ____________________
 
 ### Collaboration
 #### [Project Diary](https://github.com/Athleteactivism/Design-doc/wiki/Project-Diary)
-#### Meeting Notes
+#### [Meeting Notes](https://github.com/Athleteactivism/Design-doc/wiki/Meeting-Notes)
 #### Group Charter
 
 ***
