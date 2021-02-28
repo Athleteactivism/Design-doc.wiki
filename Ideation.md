@@ -24,7 +24,7 @@ Lebron James speaks on how he's more than an athlete: (https://youtu.be/8IbUfAfD
 [![Lebron James More than an Athelte](https://i.ytimg.com/vi/8IbUfAfDq4s/hqdefault.jpg)](https://youtu.be/8IbUfAfDq4s)
 
 
-**Megan Rapinoe:** Megan Rapinoe was raised in an extremely conservative part of northern California. Growing up in a family of avid soccer players, she was just like any ordinary athlete that had dreams of playing professionally. When Megan was part of the national team for the Olympics in 2016, she took a knee during the national anthem in 2016 to protest injustice and inequality, following in the footsteps of former NFL star Colin Kaepernick and making her the first white athlete to do so. "She told Yahoo! Sports that Kaepernick inspired her 'to actually think about these things' and made her feel like she had no choice but to take a knee. 'Like, how can you not support?' she asked."
+**Megan Rapinoe:** Megan Rapinoe was raised in an extremely conservative part of northern California. Growing up in a family of avid soccer players, she was just like any ordinary athlete that had dreams of playing professionally. When Megan was part of the national team for the Olympics in 2016, she took a knee during the national anthem to protest injustice and inequality, following in the footsteps of former NFL star Colin Kaepernick and making her the first white athlete to do so. "She told Yahoo! Sports that Kaepernick inspired her 'to actually think about these things' and made her feel like she had no choice but to take a knee. 'Like, how can you not support?' she asked."
 
 (https://www.thelist.com/157733/the-untold-truth-of-megan-rapinoe/?utm_campaign=clip)
 
