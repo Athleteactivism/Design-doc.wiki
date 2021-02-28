@@ -15,9 +15,16 @@ Who is the audience for this perspective?
 <p align="center"> https://res.cloudinary.com/tsl/image/upload/s--hj-E82P4--/c_scale,h_400,w_600/v1599834404/chiefs-boo.jpg</p>
 
 <p align="center">
-Many athletes argue that issues of racial equality can not be ignored any longer in the United States. The death of George Floyd was the tipping point for many professional athletes. These athletes recognize that they have a high platform and that they need to use it for positive social change. Athletes from all around the country want their voices heard and believe that they have a right to discuss the issues they want on a national scale. Mant fans want to 
+Many athletes argue that issues of racial equality can not be ignored any longer in the United States. The death of George Floyd was the tipping point for many professional athletes. These athletes recognize that they have a huge platform and that they need to use it for positive social change. Athletes from all around the country want their voices heard and believe that they have a right to discuss the issues they want on a national scale. The opposition believes that players do not have this right. They argue that athletes have a job and that job does not involve discussing politics. 
 
 </p>
 
+<p align="center">
+  <img width="460" height="300" src="https://media1.s-nbcnews.com/i/newscms/2020_31/3401236/200731-blm-nba-pelicans-jazz-kneel-se-1020a_f6eefa0840f6f4cd0c584bf804099d02.jpg">
+</p>
+<p align="center"> https://media1.s-nbcnews.com/i/newscms/2020_31/3401236/200731-blm-nba-pelicans-jazz-kneel-se-1020a_f6eefa0840f6f4cd0c584bf804099d02.jpg</p>
+
+<p align="center">
 
 
+</p>
