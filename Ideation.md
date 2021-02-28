@@ -8,7 +8,7 @@ Shown below is a video of KC Chiefs Fans BOOING Players As They Link Hands In A 
 
 The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
 
- <img width="400" height="300" src="https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2013%2F1011%2Fmag_lebron%2Dtrilogy01jr_576.jpg&w=1140&cquality=40&format=jpg"> <img width="400" height="300" src="https://img2.thelist.com/img/gallery/the-untold-truth-of-megan-rapinoe/megan-rapinoe-grew-up-in-a-conservative-area-1562608283.jpg "> 
+ <img width="420" height="300" src="https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2013%2F1011%2Fmag_lebron%2Dtrilogy01jr_576.jpg&w=1140&cquality=40&format=jpg"> <img width="420" height="300" src="https://img2.thelist.com/img/gallery/the-untold-truth-of-megan-rapinoe/megan-rapinoe-grew-up-in-a-conservative-area-1562608283.jpg "> 
 
 (Left: https://www.espn.com/nba/story/_/id/9825052/how-lebron-james-life-changed-fourth-grade-espn-magazine; Right: https://www.thelist.com/157733/the-untold-truth-of-megan-rapinoe/)
 
