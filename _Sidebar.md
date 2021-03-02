@@ -2,7 +2,7 @@
 ____________________
 
 ### Sport and Culture
-#### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Project-&-Culture)
+#### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
 
 
 ***
