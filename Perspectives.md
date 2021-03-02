@@ -1,7 +1,7 @@
 After George Floyd's tragic death from being pinned down to the ground by an officer's knee, American male and female athletes have become even more high-profile activists against racism. Some examples of activism by athletes include kneeling for the anthem, increased social media awareness, and participation in marches. These athletes feel that because they have a large platform and audience, that they should use it to promote racial equality. Additionally, many athletes are tired of being treated as if they aren't allowed to involve themselves in areas outside of their sport. Nevertheless, athletes' increased involvement in politics has angered many fans. Believe that politics and sports should be separated, many people insist that athletes should stick to their sport and perform the job they get paid to do. 
 
 
- <img width="450" height="300" src="https://i.cbc.ca/1.5620942.1592678551!/fileImage/httpImage/nataha-cloud.jpg"> <img width="450" height="300" src="https://e0.365dm.com/20/05/768x432/skysports-sancho-jadon-dortmund_5003104.jpg?20200531183224 "> 
+ <img width="430" height="300" src="https://i.cbc.ca/1.5620942.1592678551!/fileImage/httpImage/nataha-cloud.jpg"> <img width="430" height="300" src="https://e0.365dm.com/20/05/768x432/skysports-sancho-jadon-dortmund_5003104.jpg?20200531183224 "> 
 
 (Left: https://www.cbc.ca/sports/wnba-social-justice-atlanta-dream-morgan-campbell-1.5681845; Right: https://www.skysports.com/football/news/11899/11999803/george-floyd-death-no-action-against-jadon-sancho-for-supportive-message/)
 
