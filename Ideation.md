@@ -1,4 +1,4 @@
-The ultimate VR experience should entail the point of view an athlete, what they experience on a day to day basis, and what life was like during their childhood. As a fan or just a person watching sports for the first time, it is easy to judge the athletes because we see their lives through the luxurious lens of media; however, through this VR experience, we will be able to experience what they experience, the bad and the good. This will give both sides an understanding of each other and hopefully bring resolution to the conflict and create a hybrid space for people with different cultures to co-exist.
+The ultimate VR experience should entail the point of view an athlete, what they experience on a day to day basis and what life was like during their childhood. As a fan or just a person watching sports for the first time, it is easy to judge the athletes because we see their lives through the luxurious lens of media; however, through this VR experience, we will be able to experience what they experience — the good and the bad. This will give both sides an understanding of each other and hopefully bring resolution to the conflict and create a hybrid space for people with different cultures to co-exist.
 
 
 ## **Story arc:**
@@ -45,19 +45,11 @@ The two athletes shown above are only 2 of many and do not encompass the stories
 The purpose of the VR experience is to allow people to understand the perspective and reasoning behind the activist athletes. Whether they are sport fans or not, it is crucial for this experience to create a space for conservation, and more importantly, allow people to listen and to understand athletes' choices before criticizing them. I hope that this project can foster empathy and a conversational space where people can bring their respective cultures and create more compassion, not conflict.
  
 
-## **Audience takeaway:**
-
 While athletes often get idealized and labeled as having the perfect life and occupation, they are human too. Because their name carries fame and honor, athletes feel so much pressure to play the part of the "unbreakable and ever-confident superhuman" — to be the perfect role model for all of their fans. Because of their circumstances and job as an entertainer, athletes' stories and their struggles are often neglected. Our project seeks to bring to light the stories of athletes themselves, that their experiences is what makes them who they are. Therefore, these activist athletes are simply reflecting on their own life and using their platform to fight for a better tomorrow for the generations that come after them. 
 
-## **What makes the story interesting?**
 
-The story is going to be based on the perspective of athletes' childhoods and life experiences from their point of view. It is going to be focused on their feelings and experiences as they combat negativity and criticism when fighting for equality.
+Time and time again, people with little to no experience or knowledge of a sports are compelled to advise athletes on what they should do and judge their decisions. Because of the public pressure, many athletes are forced to silence their opinions and perspectives. As a group, we believe that the stories of these athletes need to be spotlighted, to prevent any misunderstanding or misconceptions. The counter-narrative story is going to be based on the perspective of athletes' childhoods and life experiences from their point of view. It is going to be focused on their feelings and experiences as they combat negativity and criticism when fighting for equality.
 
-## **Why this story:**
 
-Time and time again, people with little to no experience or knowledge of a sports are compelled to advise athletes on what they should do and judge their decisions. Because of the public pressure, many athletes are forced to silence their opinions and perspectives. As a group, we believe that the stories of these athletes need to be spotlighted, to prevent any misunderstanding or misconceptions. 
 
-## **Dominant narrative in the culture or a counter-narrative?** 
-
-The story is a counter-narrative because it goes against the argument that athletes should focus on playing their sports. 
 
