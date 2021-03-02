@@ -2,12 +2,12 @@
 ____________________
 
 ### Sport and Culture
-#### [Project & Culture](https://github.com/Athleteactivism/Design-doc/wiki/Project-&-Culture)
+#### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Project-&-Culture)
 
 
 ***
 ### Perspective Taking
-#### [Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Controversy)
+#### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Controversy)
 
 ***
 ### Storytelling
