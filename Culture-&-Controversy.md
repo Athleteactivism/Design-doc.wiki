@@ -13,6 +13,8 @@ Even though patriotism is easily defined by a dictionary, the meaning of patriot
 
 ![](https://i1.wp.com/thesocietypages.org/engagingsports/files/2019/06/Kaep1.jpg?resize=1024%2C654&ssl=1)
 
+(photo from Idaho Statesman)
+
 
 Soon after Colin Kaepernick's decision to protest, the San Francisco 49ers made it clear that they would be cutting him, and he was left without a job. This gained heavy media attention because there were many reports of Colin Kaepernick being blackballed by the GMs.
 
