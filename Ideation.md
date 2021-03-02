@@ -1,3 +1,6 @@
+The ultimate VR experience should entail the point of view an athlete, what they experience on a day to day basis, and what life was like during their childhood. As a fan or just a person watching sports for the first time, it is easy to judge the athletes because we see their lives through the luxurious lens of media; however, through this VR experience, we will be able to experience what they experience, the bad and the good. This will give both sides an understanding of each other and hopefully bring resolution to the conflict and create a hybrid space for people with different cultures to co-exist.
+
+
 ## **Story arc:**
 The story will start by a general overview and display of all of the athlete protests across different sports, basketball, football, soccer, tennis, and more. It will include the disapproval from fans and the negativity surrounding their peaceful acts of justice.
 
