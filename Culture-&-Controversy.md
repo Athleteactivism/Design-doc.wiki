@@ -14,7 +14,7 @@ Even though patriotism is easily defined by a dictionary, the meaning of patriot
 ![](https://i1.wp.com/thesocietypages.org/engagingsports/files/2019/06/Kaep1.jpg?resize=1024%2C654&ssl=1)
 
 
-Soon afterwards, the San Francisco 49ers made it clear that they would be cutting him and Kaepernick was left without a job. This gained heavy media attention because there were many reports of Colin Kaepernick being blackballed by the GMs.
+Soon after Colin Kaepernick's decision to protest, the San Francisco 49ers made it clear that they would be cutting him, and he was left without a job. This gained heavy media attention because there were many reports of Colin Kaepernick being blackballed by the GMs.
 
 
 Gaining support from celebrities and athletes around the world, it was no doubt that Colin Kaepernick was not in this fight alone. Having a persisting stance of disrespect against the country, many people tried to silence athletes that followed Kaepernick's lead with the idea that they should just "shut up and play ball". Most recently, soccer legend Zlatan Ibrahimovic came out to say that Lebron James should stop being involved in politics and simply focus on basketball. Zlatan's words go to represent the millions of other people who are against political activism by non-politicians. Zlatan emphasized that in American culture and in the culture of sports in general, sports and politics should be set apart. 
