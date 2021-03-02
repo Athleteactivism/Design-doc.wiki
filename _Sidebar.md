@@ -7,7 +7,7 @@ ____________________
 
 ***
 ### Perspective Taking
-#### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Controversy)
+#### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
 
 ***
 ### Storytelling
