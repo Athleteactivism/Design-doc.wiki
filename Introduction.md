@@ -7,6 +7,6 @@ Across all major sports, both female and male, there was a large movement to pro
 ![Lebron James and Los Angeles Lakers protesting the death of George Floyd during the NBA Bubble](https://i.insider.com/5f29d0f158c24d5cc2029579?width=1200&format=jpeg)
 https://i.insider.com/5f29d0f158c24d5cc2029579?width=1000&format=jpeg&auto=webp
 
-"A lot of people talk about [how] Black Lives Matter is a movement,” he said. “It’s not a movement. When you’re black, it’s not a movement. It’s a lifestyle. This is a walk of life. When you wake up and you’re black, that’s what it is. This is who we are." - _reported to the Washington Post in July of 2020_
+"A lot of people talk about [how] Black Lives Matter is a movement,” Lebron James said. “It’s not a movement. When you’re black, it’s not a movement. It’s a lifestyle. This is a walk of life. When you wake up and you’re black, that’s what it is. This is who we are." - _reported to the Washington Post in July of 2020_
 
 In this project, we aim to design an immersive virtual experience that follows the life of high profile athletes from their youth through stardom. This experience highlights their battles or perspectives on racism throughout their childhood into to the big names we know today. We want the audience to feel the pressure and scrutiny that comes along with the fame and riches of these high profile athletes as we invite people with different cultures on a journey to better understand the Black Lives Matter movement through the eyes of the athletes that led it.
