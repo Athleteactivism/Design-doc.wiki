@@ -1,5 +1,5 @@
 ### Elevator Pitch 
 
-The generational movement, 'Black Lives Matter', forced organizations and teams to finally give their players power to use their platforms to promote change. This project is meant for anyone who watches sports, regardless of their stance on politics or controversial topics like racism. We designed an experience that will help you better understand the lives and perspectives of high-profile athletes you love to cheer for and against by putting you in their shoes virtually.
+The generational movement, 'Black Lives Matter', finally gave professional athletes a voice and the power to use their platforms. However, understanding the controversy that came with the athlete's increased involvement, this project seeks to design an experience for anyone who watches sports in order to help them better understand the perspectives of high-profile athletes. Through examining Lebron James' childhood and putting the audience in real-life situations, our experience bridges the gap between an athlete and a fan that hopes to foster more understanding and acceptance. 
 
 
