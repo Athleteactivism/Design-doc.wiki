@@ -9,8 +9,7 @@ Shown below is a video of KC Chiefs Fans BOOING Players As They Link Hands In A 
 [![KC Chiefs Fans BOOING Players As They Link Hands In A Moment Of Unity](https://i.ytimg.com/vi/6Fiy8IJM9rQ/hqdefault.jpg)](https://youtu.be/6Fiy8IJM9rQ)
 
 
-The experience will then follow the lives and experiences of two prominent sport figures: Lebron James and Megan Rapinoe. 
-
+The experience will then follow the life and experience of a prominent sport figure: Lebron James.
  <img width="420" height="300" src="https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2013%2F1011%2Fmag_lebron%2Dtrilogy01jr_576.jpg&w=1140&cquality=40&format=jpg"> <img width="420" height="300" src="https://img2.thelist.com/img/gallery/the-untold-truth-of-megan-rapinoe/megan-rapinoe-grew-up-in-a-conservative-area-1562608283.jpg "> 
 
 (Left: https://www.espn.com/nba/story/_/id/9825052/how-lebron-james-life-changed-fourth-grade-espn-magazine; Right: https://www.thelist.com/157733/the-untold-truth-of-megan-rapinoe/)
@@ -27,18 +26,7 @@ Lebron James speaks on how he's more than an athlete: (https://youtu.be/8IbUfAfD
 [![Lebron James More than an Athelte](https://i.ytimg.com/vi/8IbUfAfDq4s/hqdefault.jpg)](https://youtu.be/8IbUfAfDq4s)
 
 
-**Megan Rapinoe:** Megan Rapinoe was raised in an extremely conservative part of northern California. Growing up in a family of avid soccer players, she was just like any ordinary athlete that had dreams of playing professionally. When Megan was part of the national team for the Olympics in 2016, she took a knee during the national anthem to protest injustice and inequality, following in the footsteps of former NFL star Colin Kaepernick and making her the first white athlete to do so. "She told Yahoo! Sports that Kaepernick inspired her 'to actually think about these things' and made her feel like she had no choice but to take a knee. 'Like, how can you not support?' she asked."
-
-(https://www.thelist.com/157733/the-untold-truth-of-megan-rapinoe/?utm_campaign=clip; https://www.wbur.org/hereandnow/2019/12/13/megan-rapinoe-soccer-world-cup-video)
-
-<p align="center">
-Megan Rapinoe kneels during the playing of the national anthem: 
-<p align="center">
-<img width="400" height="300" src="https://i.guim.co.uk/img/media/834d12d3871fec1505231f60179a2e38c8942f7a/0_0_5184_3456/master/5184.jpg?width=620&quality=45&auto=format&fit=max&dpr=2&s=0cb1641e5a6d2a1f2d0607e17a580770">
-<p align="center">
-(Photograph: Kyle Robertson/AP)
-
-The two athletes shown above are only 2 of many and do not encompass the stories of all athletes. However, highlighting their perspectives might help people understand why they chose to use their platforms to protest. Yes, they are athletes, but they are also human too. 
+The story of Lebron James does not encompass the stories of all athletes. However, highlighting his perspective might help people understand why they chose to use their platforms to protest. Yes, they are athletes, but they are also human too. Nevertheless, to make this VR experience more personal, the story arc will then transition into an interactive element: the audience will be placed in the shoes of an anonymous professional athlete and be asked to make many decisions regarding their career, if or if not to address the protests, personal conflicts, etc. These decisions will have a direct impact on what happens to them next and the reaction they receive from society. 
 
 ## **Purpose of the VR experience:** 
 
