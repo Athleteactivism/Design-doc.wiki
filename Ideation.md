@@ -26,7 +26,9 @@ Lebron James speaks on how he's more than an athlete: (https://youtu.be/8IbUfAfD
 [![Lebron James More than an Athelte](https://i.ytimg.com/vi/8IbUfAfDq4s/hqdefault.jpg)](https://youtu.be/8IbUfAfDq4s)
 
 
-The story of Lebron James does not encompass the stories of all athletes. However, highlighting his perspective might help people understand why they chose to use their platforms to protest. Yes, they are athletes, but they are also human too. Nevertheless, to make this VR experience more personal, the story arc will then transition into an interactive element: the audience will be placed in the shoes of an anonymous professional athlete and be asked to make many decisions regarding their career, if or if not to address the protests, personal conflicts, etc. These decisions will have a direct impact on what happens to them next and the reaction they receive from society. 
+The story of Lebron James does not encompass the stories of all athletes. However, highlighting his perspective might help people understand why they chose to use their platforms to protest. Yes, they are athletes, but they are also human too. 
+
+Nevertheless, to make this VR experience more personal, the story arc will then transition into an **interactive element**: the audience will be placed in the shoes of an anonymous professional athlete and be asked to make many decisions regarding their career, if or if not to address the protests, personal conflicts, etc. These decisions will have a direct impact on what happens to them next and the reaction they receive from society. 
 
 ## **Purpose of the VR experience:** 
 
