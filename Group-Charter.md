@@ -10,4 +10,4 @@ Creative teams combine their individual skills from their respective disciplines
 
 2. How do creative teams work with stakeholders?
 
-Creative teams are always striving to work with stakeholders, to have a better understanding of their point of view in order to be better informed of the conflict and seek ways to address them. Teams propose solutions that attack a problem from a new perspective and openly take criticism and feedback from their stakeholders to continually revise and improve their project. While educating the stakeholders, creative teams are always transparent with them by sharing all necessary information. 
+Creative teams are always striving to work with stakeholders, to have a better understanding of their point of view in order to be better informed of the conflicts and seek ways to address them. Teams propose solutions that attack a problem from a new perspective and openly take criticism and feedback from their stakeholders to continually revise and improve their project. While educating the stakeholders, creative teams are always transparent with them by sharing all necessary information. 
