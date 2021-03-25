@@ -13,8 +13,8 @@ ____________________
 ### Storytelling
 #### [Ideation](https://github.com/Athleteactivism/Design-doc/wiki/Ideation)
 #### [Elevator Pitch](https://github.com/Athleteactivism/Design-doc/wiki/Elevator-Pitch)
-#### [Design Process] (https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
-#### [Pre-visualisations and Prototypes/Storyboards] 
+#### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
+#### [Pre-visualisations and Prototypes/Storyboards](https://github.com/Athleteactivism/Design-doc/wiki/Storyboards)
 #### Audience Testing and Feedback
 
 ***
