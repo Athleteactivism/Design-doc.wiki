@@ -26,3 +26,32 @@ Staging Post #2 Notes:
 * Explain why we choose to design the story in the way we did and what perspectives it highlights
 
 
+Staging Post #3 Notes:
+
+4/7 Meeting Notes:
+ 
+* Chose our final story arc
+* Discussed why we are choosing this story for our experience
+* Went over feedback from Staging Post #2
+* Assigned independent roles/items to complete due before in-class workshop on 4/13
+
+4/13 Meeting Notes:
+
+* In-class workshopping ~45 minutes
+* Goal: Finalize the story arc/transcript for the wireframe and prototype, explore options for creating our prototype, and ensure everyone knows what to do regarding their part
+* Walked through the two ways we are going to put together the prototype: live 360 degrees pictures and pixexid
+* Envisioned where the live 360 degree pictures would be taken on campus
+* Scheduled due dates for the parts of this staging post — finish the wireframe, prototype, and trailer transcript by this weekend, 4/18
+* If anyone has questions, they can text the group chat or schedule a quick group meeting before we meet again the week of 4/19
+
+4/19 Meeting Notes:
+
+* 2½  hour meeting over zoom to go over all the independent work everyone completed over the past week and weekend
+* Reviewed wireframe and discussed the connection between the wireframe and prototype
+* Went over the 360 degree photos taken over the weekend and agreed on implementing some extra photos
+* Discussed our ideas for the trailer and collaborated on the trailer script/finding images and videos
+* Scheduled a due date of 4/20 to complete the missing parts needed to complete the prototype and trailer
+* Agreed to finish all the parts of Staging Post #3 by 4/21 so we can review everything before the deadline
+
+
+
