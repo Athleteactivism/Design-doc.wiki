@@ -50,6 +50,7 @@ Staging Post #3 Notes:
 * Reviewed wireframe and discussed the connection between the wireframe and prototype
 * Went over the 360 degree photos taken over the weekend and agreed on implementing some extra photos
 * Discussed our ideas for the trailer and collaborated on the trailer script/finding images and videos
+* Trailer notes: https://docs.google.com/document/d/1DS171tBqhmihkrFknZroeQ9STXJOBbW8d1HymF0-J6o/edit?usp=sharing
 * Scheduled a due date of 4/20 to complete the missing parts needed to complete the prototype and trailer
 * Agreed to finish all the parts of Staging Post #3 by 4/21 so we can review everything before the deadline
 
