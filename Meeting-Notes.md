@@ -1,7 +1,7 @@
-Staging Post #1 Notes:
+**Staging Post #1 Notes:**
 https://docs.google.com/document/d/10tOkFVXszrvWBObQv1-mDl01xXJahzJop_NJdPYnoYQ/edit
 
-Staging Post #2 Notes:
+**Staging Post #2 Notes:**
 
 3/17 Meeting Notes:
 
@@ -26,7 +26,7 @@ Staging Post #2 Notes:
 * Explain why we choose to design the story in the way we did and what perspectives it highlights
 
 
-Staging Post #3 Notes:
+**Staging Post #3 Notes:**
 
 4/7 Meeting Notes:
  
