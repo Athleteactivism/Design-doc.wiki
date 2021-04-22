@@ -16,8 +16,7 @@ ____________________
 #### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
 #### [Pre-visualisations and Prototypes/Storyboards](https://github.com/Athleteactivism/Design-doc/wiki/Storyboards)
 #### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
-#### [Wireframe/Prototype](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe-&-Prototype)
-#### [Trailer](https://github.com/Athleteactivism/Design-doc/wiki/Trailer)
+#### [Wireframe/Prototype/Trailer](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe-&-Prototype)
 #### Audience Testing and Feedback
 
 ***
