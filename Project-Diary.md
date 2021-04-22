@@ -13,3 +13,14 @@ Staging Post #2:
 * We held a ~90 minute zoom meeting on Wednesday, March 17 to review each others' storyboards and make necessary changes. We ended the meeting by assigning editing roles and visuals jobs to complete before the next time we would meet.
 * We used the 40 minute workshopping session in class on Tuesday, March 23 to work on the competitive audit and discuss main story arc. At this time, the majority of the storyboards were complete, with exceptions to changes in #1A and a little work needed to be done on our feedback doc.  
 * Throughout this process, we used iMessage to communicate with each other, asking any clarifying questions and always informing each other of the changes being made. 
+
+Staging Post #3:
+* Reviewed feedback from Staging Post #2 and discussed future changes. Feedback notes can be found here:
+https://docs.google.com/document/d/1Sv9VvknGTbn0vwst62QL1PaIdilKaKZ70WMw5Td_ff8/edit?usp=sharing
+* Met on April 7th to discuss which storyboard we would use for our experience and why we chose it — agreed that it come take parts from both Storyboard 1A and 1B
+* Finalized the storyboard, adding all the extra scenes, dialogue, and voiceovers
+* In-class workshop on April 13th was used to explore our options in terms of creating our wireframe and prototype; we decided on using 360 degree photos that would be taken on campus
+* Independent work included working on the wireframe, recording voiceover, taking pictures, and writing scripts
+* Zoom meeting on April 19th was used to go over all the independent work everyone completed, compiling them together and discussing our ideas for the trailer and collaborated on the trailer script
+* Added some last photos and voiceovers into our final wireframe and prototype
+* Again, we used iMessage to communicate with each other
