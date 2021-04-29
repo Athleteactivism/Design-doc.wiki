@@ -54,5 +54,15 @@ https://docs.google.com/document/d/10tOkFVXszrvWBObQv1-mDl01xXJahzJop_NJdPYnoYQ/
 * Scheduled a due date of 4/20 to complete the missing parts needed to complete the prototype and trailer
 * Agreed to finish all the parts of Staging Post #3 by 4/21 so we can review everything before the deadline
 
+**Staging Post #4 Notes:**
 
+4/27 Meeting Notes:
+
+* In-class time (~40 minutes) to go over team de-brief of Staging Post #3
+* Finished de-brief worksheet
+* Reviewed all the parts to SP4, revisions to the team charter, created a planned schedule to the presentation element and assigned specific parts of the presentation to each team members (due by Thursday, 4/29)
+
+4/29 Meeting Notes:
+
+* Workshopping for SP4 in class (~40 minutes)
 
