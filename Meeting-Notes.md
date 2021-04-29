@@ -64,5 +64,9 @@ https://docs.google.com/document/d/10tOkFVXszrvWBObQv1-mDl01xXJahzJop_NJdPYnoYQ/
 
 4/29 Meeting Notes:
 
-* Workshopping for SP4 in class (~40 minutes)
+* Workshopping for SP4 in class (~60 minutes)
+* Goal: transfer all the writing from our presentation doc to the slides so that we can run through the entire presentation over the weekend
+* Reviewed and discussed the instructors' feedback of SP3 and worked on the feedback doc
+* Moved most of our information for the presentation from our google doc to slides
+* Scheduled to meet Sunday, 5/2 to run through the presentation
 
