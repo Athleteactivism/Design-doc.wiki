@@ -1,4 +1,5 @@
 #### [Introduction](https://github.com/Athleteactivism/Design-doc/wiki/Introduction)
+#### [Team Biography](https://github.com/Athleteactivism/Design-doc/wiki/Team-Biography)
 ____________________
 
 ### Sport and Culture
