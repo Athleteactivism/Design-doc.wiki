@@ -70,3 +70,11 @@ https://docs.google.com/document/d/10tOkFVXszrvWBObQv1-mDl01xXJahzJop_NJdPYnoYQ/
 * Moved most of our information for the presentation from our google doc to slides
 * Scheduled to meet Sunday, 5/2 to run through the presentation
 
+5/2 Meeting Notes:
+* ~2 hour meeting over zoom to review/edit independent progress on the presentation
+* Put together presentation slides and speaker notes
+* Discussed next steps for SP4, assigning roles and work for each team member along with deadlines
+* Agreed to meet again the next day to run through presentation after each team member individually prepares their part
+
+5/3 Meeting Notes:
+* Quick 30 minute zoom meeting to run through the presentation in preparation for class the next day
