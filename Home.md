@@ -2,7 +2,7 @@
 
 # VR Experience: MORE THAN JUST ATHLETES
 
-Created by: Alex Javier, Amor Ai, Asyer Jonas, Zach Van Bennekum
+Created by: Alex Javier, Amor Ai, Asyer Yonas, Zach Van Bennekum
 
 ## Project trailer:
 
