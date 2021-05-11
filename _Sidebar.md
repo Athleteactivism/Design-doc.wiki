@@ -31,8 +31,8 @@ ____________________
 
 ***
 ### Material Archive
-#### Product Handover Notes
+#### [Product Handover Notes](
 #### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
 #### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
 #### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
-#### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
+#### [Miscellaneous Docs](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
