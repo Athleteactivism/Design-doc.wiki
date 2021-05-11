@@ -3,13 +3,16 @@
 #### [Team Biography](https://github.com/Athleteactivism/Design-doc/wiki/Team-Biography)
 ____________________
 
-### Sport and Culture
+### Story Development
 #### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
 
 
 ***
-### Perspective Taking
+### Mockups
 #### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
+
+***
+### Experience Statement
 
 ***
 ### Storytelling
