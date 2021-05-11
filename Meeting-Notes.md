@@ -86,4 +86,5 @@ https://docs.google.com/document/d/10tOkFVXszrvWBObQv1-mDl01xXJahzJop_NJdPYnoYQ/
 * Worked on inserting pictures into 360 degree photos (did not work)
 
 5/11 Meeting Notes:
-* 30 minute zoom meeting in preparation for the final presentation
+* 90 minute zoom meeting to finalize our Github site
+* We also went over our presentation in preparation for our final class
