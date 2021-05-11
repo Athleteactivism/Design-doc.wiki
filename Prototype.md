@@ -1,1 +1,1 @@
-Click on the image to play:
+Click on image to play prototype:
