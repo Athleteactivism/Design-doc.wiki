@@ -29,11 +29,12 @@ Staging Post #4:
 * Collaborated on a detailed checklist breaking apart Staging Post #4 and the presentation, assigning roles and deadlines to each team member
 * Reviewed feedback from Staging Post #3 and discussed future changes. Feedback notes can be found here:
 https://docs.google.com/document/d/1Gowdq2rNM46fEXgez-NwDKiBVYPOHA5fnwx32Kc6Y80/edit
-* Individually worked on each assigned part of the presentation and transferred all of our writing onto slides in class on 4/27
+* Individually worked on each assigned part of the presentation and transferred all of our writing onto slides in class on 4/29
 * Met over zoom on 5/2 to review and revise the independent progress on the presentation
 * Finalized slides and met on 5/3 to run through the presentation together as a team
-* Discussed ideas for the trailer and discussed revisions on our wireframe/prototype
+* Discussed ideas for the trailer and discussed revisions to our wireframe/prototype
 * Reviewed feedback on our presentation and updated our slides accordingly
 * Finalized our trailer, deliverables, and made changes to our Github page
 * Prepared for our final presentations on 5/11
+* Communicated via iMessage
 * Done!
