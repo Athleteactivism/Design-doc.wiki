@@ -16,7 +16,6 @@ ____________________
 #### [Elevator Pitch](https://github.com/Athleteactivism/Design-doc/wiki/Elevator-Pitch)
 #### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
 #### [Pre-visualisations and Prototypes/Storyboards](https://github.com/Athleteactivism/Design-doc/wiki/Storyboards)
-#### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
 #### [Wireframe/Prototype/Trailer](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe-&-Prototype-&-Trailer)
 #### Audience Testing and Feedback
 
@@ -28,4 +27,5 @@ ____________________
 #### [Teamwork/Group Charter](https://github.com/Athleteactivism/Design-doc/wiki/Group-Charter)
 
 ***
+#### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
 #### Product Handover Notes
