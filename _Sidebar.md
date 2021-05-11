@@ -9,7 +9,9 @@ ____________________
 
 ***
 ### Mockups
-#### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
+#### [Wireframe](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe)
+#### [Prototype] ()
+#### [Trailer] 
 
 ***
 ### Experience Statement
