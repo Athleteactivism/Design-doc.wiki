@@ -4,7 +4,10 @@
 ____________________
 
 ### Story Development
+#### [Overview] (
 #### [Audience Testing and Feedback](https://github.com/Athleteactivism/Design-doc/wiki/Playtesting)
+#### [Personas] (
+#### [Project Goals] (
 
 
 ***
