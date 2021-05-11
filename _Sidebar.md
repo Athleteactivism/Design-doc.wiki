@@ -28,5 +28,8 @@ ____________________
 #### [Teamwork/Group Charter](https://github.com/Athleteactivism/Design-doc/wiki/Group-Charter)
 
 ***
-#### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
+### Material Archive
 #### Product Handover Notes
+#### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
+#### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
+#### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
