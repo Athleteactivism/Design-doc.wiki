@@ -21,21 +21,17 @@ ____________________
 #### [Reflection](https://github.com/Athleteactivism/Design-doc/wiki/Reflection)
 
 ***
-### Storytelling
-#### [Ideation](https://github.com/Athleteactivism/Design-doc/wiki/Ideation)
-#### [Elevator Pitch](https://github.com/Athleteactivism/Design-doc/wiki/Elevator-Pitch)
-
-***
 
 ### Collaboration
 #### [Project Diary](https://github.com/Athleteactivism/Design-doc/wiki/Project-Diary)
 #### [Meeting Notes](https://github.com/Athleteactivism/Design-doc/wiki/Meeting-Notes)
-#### [Teamwork/Group Charter](https://github.com/Athleteactivism/Design-doc/wiki/Group-Charter)
+#### [Team Charter](https://github.com/Athleteactivism/Design-doc/wiki/Group-Charter)
 
 ***
 ### Material Archive
-#### [Product Handover Notes](
+#### [Ideation](https://github.com/Athleteactivism/Design-doc/wiki/Ideation)
 #### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
 #### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
+#### [Elevator Pitch](https://github.com/Athleteactivism/Design-doc/wiki/Elevator-Pitch)
 #### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
 #### [Miscellaneous Docs](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
