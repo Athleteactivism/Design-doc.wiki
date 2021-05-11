@@ -35,4 +35,4 @@ ____________________
 #### [Elevator Pitch](https://github.com/Athleteactivism/Design-doc/wiki/Elevator-Pitch)
 #### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
 #### [Feedback Documents](https://github.com/Athleteactivism/Design-doc/wiki/Feedback-Documents)
-#### [Staging Post Team Docs] (https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
+#### [Staging Post Team Docs](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
