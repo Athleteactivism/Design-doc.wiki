@@ -7,3 +7,7 @@ Script for the wireframe/prototype voiceover:
 
 https://docs.google.com/document/d/1Anb3Z1HJa_MZuSXJtr5bzLv6z52A2QYnzPMO2L1WiII/edit?usp=sharing
 
+Original Wireframe/Prototype/Trailer folder (from SP 3):
+
+https://drive.google.com/drive/folders/1pNTcFpRxgL5qCD4M-ZteSjONO7wAdGM7?usp=sharing
+
