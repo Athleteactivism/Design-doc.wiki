@@ -1,3 +1,3 @@
 **Click on image to play prototype:**
 
-[![Prototype](https://i9.ytimg.com/vi/i7yAAa-UHDQ/mq3.jpg?sqp=COjI6IQG&rs=AOn4CLAmn6qIV6t2R9nUoTd2walNXyR_1A)](https://youtu.be/i7yAAa-UHDQ)
+[![Prototype](https://i9.ytimg.com/vi/EJxfQMYGyx4/mq3.jpg?sqp=CIDz6IQG&rs=AOn4CLCKdHYicD29mx68q3KB7UU6P4EsSA)](https://youtu.be/EJxfQMYGyx4)
