@@ -13,7 +13,7 @@ ____________________
 ***
 ### Mockups
 #### [Wireframe](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe)
-#### [Prototype] ()
+#### [Prototype] (https://github.com/Athleteactivism/Design-doc/wiki/Prototype)
 #### [Trailer] 
 
 ***
