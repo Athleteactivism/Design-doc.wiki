@@ -35,6 +35,4 @@ ____________________
 #### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
 #### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
 #### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
-#### [Pre-visualizations and Prototypes/Storyboards](https://github.com/Athleteactivism/Design-doc/wiki/Storyboards)
-#### [Wireframe/Prototype/Trailer](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe-&-Prototype-&-Trailer)
 #### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
