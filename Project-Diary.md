@@ -28,5 +28,5 @@ https://docs.google.com/document/d/1Sv9VvknGTbn0vwst62QL1PaIdilKaKZ70WMw5Td_ff8/
 Staging Post #4:
 * Collaborated on a detailed checklist breaking apart Staging Post #4 and the presentation, assigning roles and deadlines to each team member
 * Reviewed feedback from Staging Post #3 and discussed future changes. Feedback notes can be found here:
-https://docs.google.com/document/d/1Gowdq2rNM46fEXgez-NwDKiBVYPOHA5fnwx32Kc6Y80/edit
+
 
