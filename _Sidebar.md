@@ -4,7 +4,7 @@
 ____________________
 
 ### Story Development
-#### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
+#### [Audience Testing and Feedback](https://github.com/Athleteactivism/Design-doc/wiki/Playtesting)
 
 
 ***
@@ -21,10 +21,6 @@ ____________________
 ### Storytelling
 #### [Ideation](https://github.com/Athleteactivism/Design-doc/wiki/Ideation)
 #### [Elevator Pitch](https://github.com/Athleteactivism/Design-doc/wiki/Elevator-Pitch)
-#### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
-#### [Pre-visualizations and Prototypes/Storyboards](https://github.com/Athleteactivism/Design-doc/wiki/Storyboards)
-#### [Wireframe/Prototype/Trailer](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe-&-Prototype-&-Trailer)
-#### Audience Testing and Feedback
 
 ***
 
@@ -38,4 +34,7 @@ ____________________
 #### Product Handover Notes
 #### [Culture & Controversy](https://github.com/Athleteactivism/Design-doc/wiki/Culture-&-Controversy)
 #### [Perspectives](https://github.com/Athleteactivism/Design-doc/wiki/Perspectives)
+#### [Design Process](https://github.com/Athleteactivism/Design-doc/wiki/Design-Process)
+#### [Pre-visualizations and Prototypes/Storyboards](https://github.com/Athleteactivism/Design-doc/wiki/Storyboards)
+#### [Wireframe/Prototype/Trailer](https://github.com/Athleteactivism/Design-doc/wiki/Wireframe-&-Prototype-&-Trailer)
 #### [Project Overview/Notes](https://github.com/Athleteactivism/Design-doc/wiki/Project-Overview-Notes)
