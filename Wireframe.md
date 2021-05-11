@@ -1,3 +1,3 @@
 **Click on image to play wireframe:**
 
-[![Wireframe](https://i9.ytimg.com/vi/i7yAAa-UHDQ/mq3.jpg?sqp=COjI6IQG&rs=AOn4CLAmn6qIV6t2R9nUoTd2walNXyR_1A)](https://youtu.be/i7yAAa-UHDQ)
+[![Wireframe](https://user-images.githubusercontent.com/79664006/117858675-f8ff5200-b242-11eb-8df9-dd772e00a6b2.png)](https://youtu.be/i7yAAa-UHDQ)
